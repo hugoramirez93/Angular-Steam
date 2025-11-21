@@ -1,10 +1,10 @@
 * {
     margin: 0;
     padding: 0;
-    display: flex;
 }
 
 h1 {
+    display: flex;
     font-size: 4rem;
     align-items: center;
     justify-content: center;
@@ -12,16 +12,10 @@ h1 {
 }
 
 h3 {
+    display: flex;
     font-size: 2rem;
     align-items: center;
     justify-content: center;
-}
-
-.container {
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    margin-top: 50px;
 }
 
 img {
@@ -34,15 +28,18 @@ img {
 }
 
 p {
-    font-size: 20px;
+    font-size: 1rem;
+    margin-top: 50px;
 }
 
-.description {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    width: 80%;
-    margin-top: 40px;
-    margin-bottom: 150px;
+.container {
+    margin-top: 50px;
+    margin-bottom: 100px;
+    display: flex;            /* 👈 FALTABA ESTO */
+    align-items: center;       /* centra horizontalmente */
+    justify-content: center;   /* centra verticalmente si tiene altura */
+    flex-direction: column;    
+    width: 60%;
+    margin-left: auto;         /* 👈 centra la caja .container */
+    margin-right: auto;
 }
