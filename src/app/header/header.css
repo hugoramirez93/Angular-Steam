@@ -1,0 +1,18 @@
+.container-fluid {
+    background-color: #514e53;
+    padding: 10px;
+}
+
+a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+button {
+    margin-left: 10px;
+    background-color: #dcdadd;
+    color: rgb(61, 61, 61);
+    border: 1px solid black;
+    border-radius: 9px;
+}
